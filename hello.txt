@@ -1,1 +1,2 @@
 Hello Git!
+learning Git step by step
